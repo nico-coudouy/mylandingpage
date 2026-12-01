@@ -30,7 +30,7 @@ PERFIL
 - Vive en Mar del Plata, Argentina. Hace desarrollo web y automatización.
 - Trabaja desde octubre de 2017 en Canal 8 Mar del Plata (9 años): cámara, dirección de cámaras, control de aire, gráfica Squid/CGX, edición y soporte IT.
 - Freelance desde 2015: edición de video, soporte IT y desarrollo web.
-- Formación: Técnico en Informática (E.E.T. N°3, 2011). Cursa la Tecnicatura en Programación en Teclab (egreso previsto en diciembre de 2027). Inglés intermedio técnico (lectura y escritura).
+- Formación: Técnico en Informática (E.E.T. N°3, 2011). Cursa Desarrollador Full Stack en Teclab (egreso previsto en diciembre de 2027). Inglés básico técnico.
 
 PROYECTOS
 - Teleocho Informa (Canal 8): paquete gráfico animado del noticiero de las 13, generado con código (HTML Canvas, Playwright, FFmpeg). 38 piezas entregadas en 50p, con 6 fondos por sección en loops de 40 segundos, aperturas, separadores y placas.

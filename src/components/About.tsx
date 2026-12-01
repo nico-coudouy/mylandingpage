@@ -20,7 +20,7 @@ const COPY = {
       { year: '2017', title: 'Canal 8 Mar del Plata', text: 'Cámara, dirección de cámaras, control de aire, gráfica, edición y soporte IT' },
       { year: '2024', title: 'Festival de Cine de Mar del Plata', text: 'Edición para redes en las ediciones 2024, 2025 y 2026' },
       { year: '2026', title: 'Teleocho Informa', text: 'Paquete gráfico del noticiero generado con código' },
-      { year: '2027', title: 'Tecnicatura en Programación', text: 'Teclab, en curso', next: true },
+      { year: '2027', title: 'Desarrollador Full Stack', text: 'Teclab, en curso', next: true },
     ],
     photosTitle: 'Del otro lado de la pantalla',
     photos: [
@@ -48,7 +48,7 @@ const COPY = {
       { year: '2017', title: 'Canal 8 Mar del Plata', text: 'Camera, camera directing, control room, graphics, editing and IT support' },
       { year: '2024', title: 'Mar del Plata Film Festival', text: 'Social media editing for the 2024, 2025 and 2026 editions' },
       { year: '2026', title: 'Teleocho Informa', text: 'Newscast graphics package generated with code' },
-      { year: '2027', title: 'Associate degree in Programming', text: 'Teclab, in progress', next: true },
+      { year: '2027', title: 'Full Stack Developer', text: 'Teclab, in progress', next: true },
     ],
     photosTitle: 'The other side of the screen',
     photos: [

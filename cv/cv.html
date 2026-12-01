@@ -1,144 +1,134 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>CV Nicolás Coudouy</title>
+<title>Nicolás Coudouy — CV</title>
 <style>
-@font-face{font-family:'IBM Plex Sans';font-weight:400;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Sans';font-weight:500;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Sans';font-weight:600;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Sans';font-weight:700;src:url(fonts/ibm-plex-sans-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:400;src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:500;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
-
+@font-face{font-family:Archivo;font-weight:400;src:url(fonts/archivo-latin-400-normal.woff2)}
+@font-face{font-family:Archivo;font-weight:500;src:url(fonts/archivo-latin-500-normal.woff2)}
+@font-face{font-family:Archivo;font-weight:600;src:url(fonts/archivo-latin-600-normal.woff2)}
+@font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-latin-700-normal.woff2)}
+@font-face{font-family:Archivo;font-weight:800;src:url(fonts/archivo-latin-800-normal.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2)}
 @page{size:A4;margin:0}
-:root{--accent:#1E5AA8;--ink:#16181D;--ink2:#33373F;--muted:#4A4F59;--line:#D9DBE0}
-*{box-sizing:border-box}
-html,body{margin:0;background:#fff}
-body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-a{color:var(--accent);text-decoration:none}
-.page{zoom:.9341;width:850px;height:1202px;overflow:hidden;padding:44px 48px;color:var(--ink);font:14px/1.45 'IBM Plex Sans',sans-serif;display:flex;flex-direction:column;gap:22px}
-.mono{font-family:'IBM Plex Mono',monospace}
-header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding-bottom:18px;border-bottom:2px solid var(--ink)}
-header .id{display:flex;flex-direction:column;gap:6px}
-h1{margin:0;font-size:34px;line-height:1.05;font-weight:700;letter-spacing:-.5px}
-.role{font-size:15px;font-weight:500;color:var(--accent)}
-.stack{font-size:13px;color:var(--muted)}
-.contact{display:flex;flex-direction:column;gap:3px;align-items:flex-end;font-size:11.5px;color:var(--ink2);text-align:right}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:36px;flex-grow:1}
-main,aside{display:flex;flex-direction:column;gap:20px}
-aside{padding-left:20px;border-left:1px solid var(--line)}
-section{display:flex;flex-direction:column;gap:10px}
-h2{margin:0;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}
-h3{margin:0;font-size:15px;font-weight:600}
-p{margin:0}
-.job{display:flex;flex-direction:column;gap:6px}
-.proj{display:flex;flex-direction:column;gap:3px}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.when{font:11.5px 'IBM Plex Mono',monospace;color:var(--muted);white-space:nowrap}
-.sub{font-size:13px;color:var(--muted)}
-ul{margin:2px 0 0;padding-left:16px;display:flex;flex-direction:column;gap:4px}
-.skill{display:flex;flex-direction:column;gap:2px}
-.skill b{font-size:12px;font-weight:600}
-.skill span{font-size:13px;color:var(--ink2)}
-.edu b{font-size:13px;font-weight:600}
-.edu span{font-size:12.5px;color:var(--muted)}
+:root{--ink:#1C1814;--soft:#5A524A;--line:#E4DDD2;--acc:#FF5B1F;--acc-text:#D9450F}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;height:297mm}
+body{font-family:Archivo,sans-serif;color:var(--ink);font-size:9.7pt;line-height:1.42;padding:12mm 14mm 11mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+a{color:inherit;text-decoration:none}
+header{border-bottom:2px solid var(--ink);padding-bottom:3.2mm;margin-bottom:3.4mm;position:relative}
+.tc{position:absolute;top:0;right:0;font-family:Mono;font-size:7.6pt;color:var(--soft)}
+.tc i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-right:5px;vertical-align:1px}
+h1{font-size:25pt;font-weight:800;letter-spacing:-.02em;line-height:1}
+.role{font-size:11.4pt;font-weight:600;margin-top:1.6mm}
+.role span{color:var(--acc-text)}
+.contact{margin-top:2mm;font-size:8.4pt;color:var(--soft)}
+.contact b{color:var(--ink);font-weight:500}
+.contact .sep{color:var(--acc);margin:0 3px}
+section{margin-top:4.6mm}
+h2{font-family:Mono;font-weight:500;font-size:8pt;letter-spacing:0;text-transform:uppercase;color:var(--acc-text);display:flex;align-items:center;gap:6px;margin-bottom:1.5mm}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.lead{font-size:9.9pt}
+.lead strong{font-weight:700}
+.job{margin-top:3mm}
+.job:first-of-type{margin-top:0}
+.jh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.jh h3{font-size:10.4pt;font-weight:700}
+.jh h3 em{font-style:normal;font-weight:500;color:var(--soft)}
+.date{font-family:Mono;font-size:8pt;color:var(--soft);white-space:nowrap}
+.sub{font-size:9pt;color:var(--soft);margin:.4mm 0 .9mm}
+ul{list-style:none}
+li{position:relative;padding-left:3.8mm;margin-top:.9mm}
+li::before{content:"";position:absolute;left:.4mm;top:1.95mm;width:4px;height:4px;background:var(--acc)}
+li b{font-weight:700}
+.grp{font-weight:600;font-size:8.3pt;text-transform:uppercase;letter-spacing:.04em;margin-top:1.4mm;color:var(--ink)}
+.proj li{margin-top:.8mm}
+.skills{display:grid;grid-template-columns:31mm 1fr;row-gap:1.1mm;column-gap:3mm}
+.skills dt{font-weight:600}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:7mm}
+.edu p{margin-top:.6mm}
+.edu b{font-weight:700}
+.muted{color:var(--soft)}
 </style>
 </head>
 <body>
-<div class="page">
 
 <header>
-  <div class="id">
-    <h1>Nicolás Coudouy</h1>
-    <div class="role">Desarrollador web y de automatización</div>
-    <div class="stack">Tecnología para medios audiovisuales · Python · SQL · Next.js</div>
-  </div>
-  <div class="contact mono">
-    <a href="mailto:nicocoudouy@gmail.com">nicocoudouy@gmail.com</a>
-    <span>223 593-7732</span>
-    <a href="https://www.linkedin.com/in/nicocoudouy">linkedin.com/in/nicocoudouy</a>
+  <div class="tc"><i></i>MAR DEL PLATA · ARG</div>
+  <h1>Nicolás Coudouy</h1>
+  <p class="role">Soporte IT · Desarrollo web · Automatización <span>— 9 años en TV en vivo</span></p>
+  <p class="contact">
+    <a href="mailto:nicocoudouy@gmail.com"><b>nicocoudouy@gmail.com</b></a><span class="sep">/</span>
+    <a href="https://wa.me/5492235937732"><b>+54 9 223 593-7732</b></a><span class="sep">/</span>
+    <a href="https://nicolascoudouy.com.ar">nicolascoudouy.com.ar</a><span class="sep">/</span>
+    <a href="https://linkedin.com/in/nicocoudouy">linkedin.com/in/nicocoudouy</a><span class="sep">/</span>
     <a href="https://github.com/nico-coudouy">github.com/nico-coudouy</a>
-    <a href="https://nicolascoudouy.com.ar">nicolascoudouy.com.ar</a>
-    <span>Mar del Plata · Remoto AR/LatAm</span>
-  </div>
+  </p>
 </header>
 
-<div class="cols">
-<main>
+<section>
+  <h2>01 · Perfil</h2>
+  <p class="lead"><strong>Convierto procesos manuales en software que funciona.</strong> Hace 9 años trabajo en televisión en vivo en Canal 8 Mar del Plata: opero al aire y armo herramientas que le ahorran horas al equipo. Hago soporte IT, desarrollo web y edición de video. Busco sumarme a un equipo de desarrollo, automatización o soporte, remoto o en Mar del Plata.</p>
+</section>
 
-  <section style="gap:8px">
-    <h2>Perfil</h2>
-    <p>Convierto procesos manuales en software que funciona. Técnico en Informática con 9 años en un canal de televisión, donde combino producción audiovisual, soporte IT y desarrollo de herramientas internas. Construyo aplicaciones web con Next.js, TypeScript y Supabase, y automatizo procesos operativos con Python y SQL. Las herramientas que desarrollo las usan equipos reales todos los días. Busco sumarme a un equipo de Argentina o LatAm para crecer en software, automatización y datos.</p>
+<section>
+  <h2>02 · Experiencia</h2>
+
+  <div class="job">
+    <div class="jh"><h3>Técnico de operación broadcast y soporte IT <em>· Canal 8 Mar del Plata</em></h3><span class="date">OCT 2017 — HOY</span></div>
+    <p class="sub">Neomedia Gestión S.A. · Puestos cubiertos: switcher (control de aire), ingesta en Squid, edición, gráfica CGX, dirección de cámaras, cámara y loop.</p>
+    <ul>
+      <li>Desarrollé un conversor de rundowns de <b>Airtable a Squid (CGX)</b>: 39 zócalos por programa, carga de <b>30 a 5 minutos</b>.</li>
+      <li>Programé en <b>Python</b> un escáner del archivo de video con interfaz y salida a Excel: ahorra <b>entre 4 y 6 horas por semana</b> al equipo de archivo.</li>
+      <li>Generé con código (HTML Canvas, Playwright y FFmpeg) el paquete gráfico de Teleocho Informa: <b>38 piezas</b> en 50p.</li>
+      <li>Dirijo cámaras, opero cámara y edito para los noticieros diarios en vivo.</li>
+      <li>Doy soporte IT interno: unidades de red, scripts de inicio y resolución de problemas de software en las estaciones de trabajo.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="jh"><h3>Freelance <em>· Desarrollo web, soporte IT y edición de video</em></h3><span class="date">2015 — HOY</span></div>
+    <ul>
+      <li>Desarrollé la web de la inmobiliaria <b>Florencia Ferraro Propiedades</b> (florenciaferraro.com.ar) con Supabase y Vercel, hoy en uso.</li>
+      <li>Doy soporte IT a <b>6 a 8 estudios de abogados</b>: instalación y actualización del token de firma digital, remoto y presencial.</li>
+      <li>Migré el correo de un cliente de Google Workspace a Proton, con dominio propio y doble factor de autenticación.</li>
+      <li>Edito videos para las redes del <b>Festival Internacional de Cine de Mar del Plata</b> en 3 ediciones (2024–2026), en vertical y horizontal.</li>
+      <li>Dirigí, grabé y edité cursos completos para Valito González y Mercado Rawson, y clips para Martín Ramos Peruzzo Arquitectura. Otros clientes: Clínica Colón, Mandala Agencia, South Beach, DAIAM y Social Media Day.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="proj">
+  <h2>03 · Proyectos</h2>
+  <ul>
+    <li><b>nicolascoudouy.com.ar</b> — React 19, TypeScript y Vite en Vercel. Asistente con IA (API de Groq), herramientas que corren en el navegador (PDF, QR, WhatsApp) y un simulador interactivo del flujo de zócalos Airtable → Squid.</li>
+    <li><b>Tiza</b> (piloto) — app web de reserva de turnos para gimnasios.</li>
+    <li><b>Batalla de Baristas</b> — juego web de batalla naval para dos jugadores, conexión P2P.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>04 · Habilidades técnicas</h2>
+  <dl class="skills">
+    <dt>Desarrollo</dt><dd>JavaScript, TypeScript, React, Next.js, Python, PHP, HTML, CSS, Tailwind</dd>
+    <dt>Datos e infra</dt><dd>SQL (PostgreSQL, MySQL), Supabase, Vercel, Docker, Git y GitHub, Airtable, fundamentos de AWS</dd>
+    <dt>Soporte IT</dt><dd>Windows y Linux, redes y unidades compartidas, firma digital, correo y Google Workspace</dd>
+    <dt>Broadcast y video</dt><dd>Squid / CGX, switcher, Premiere Pro, After Effects, DaVinci Resolve · HD, 4K y múltiples formatos</dd>
+  </dl>
+</section>
+
+<div class="two">
+  <section class="edu">
+    <h2>05 · Formación</h2>
+    <p><b>Desarrollador Full Stack</b> — Teclab <span class="muted">· en curso, egreso estimado dic 2027</span></p>
+    <p><b>Técnico en Informática</b> — E.E.T. N.º 3 Domingo F. Sarmiento, Mar del Plata <span class="muted">· 2011</span></p>
   </section>
-
-  <section style="gap:12px">
-    <h2>Experiencia</h2>
-    <div class="job">
-      <div class="row"><h3>Canal 8 Mar del Plata</h3><span class="when">Oct 2017 – hoy</span></div>
-      <div class="sub">Camarógrafo, con funciones técnicas, de edición y soporte IT · Neomedia Gestión S.A.</div>
-      <ul>
-        <li>Paquete gráfico animado del noticiero Teleocho Informa: motor en HTML/Canvas y renderizador por lotes (Playwright + FFmpeg) que exportó 38 piezas en 50p.</li>
-        <li>Escáner del archivo de video en Python (interfaz gráfica, exportación a Excel, .exe con PyInstaller): indica en qué disco está cada clip y le ahorra al equipo de archivo entre 4 y 6 horas por semana.</li>
-        <li>Automatización de rundowns de Airtable a la gráfica Squid/CGX de los noticieros.</li>
-        <li>Soporte IT: redes, unidades compartidas y scripts de inicio en estaciones de trabajo.</li>
-        <li>Cámara, dirección de cámaras, control de aire, gráfica CGX y edición en programas en vivo.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="row"><h3>Freelance</h3><span class="when">2015 – hoy</span></div>
-      <div class="sub">Desarrollo web, producción audiovisual y soporte IT</div>
-      <ul>
-        <li>Edición de video para el Festival Internacional de Cine de Mar del Plata (2024, 2025 y 2026), Clínica Colón, Mandala Agencia, DAIAM e inmobiliarias.</li>
-        <li>Soporte técnico y configuración de equipos y redes para cartera propia de clientes.</li>
-      </ul>
-    </div>
+  <section class="edu">
+    <h2>06 · Idiomas</h2>
+    <p><b>Español</b> — nativo</p>
+    <p><b>Inglés</b> — básico técnico</p>
   </section>
-
-  <section>
-    <h2>Proyectos</h2>
-    <div class="proj">
-      <div class="row"><h3>Florencia Ferraro Propiedades</h3><a class="when" href="https://florenciaferraro.com.ar">florenciaferraro.com.ar</a></div>
-      <p>Web completa para una inmobiliaria: catálogo con filtros por operación, tipo, ambientes y precio, conversión con dólar oficial y contacto por WhatsApp. La inmobiliaria carga sola entre 5 y 10 propiedades por mes. Supabase y Vercel.</p>
-    </div>
-    <div class="proj">
-      <div class="row"><h3>Tiza</h3><span class="when">piloto</span></div>
-      <p>App web para reservar clases en distintos gimnasios, con marca propia para cada uno, cupos y créditos. Piloto con un gimnasio de Mar del Plata. Supabase y Vercel.</p>
-    </div>
-    <div class="proj">
-      <div class="row"><h3>Bot Pilot</h3><span class="when">en desarrollo</span></div>
-      <p>Chatbots para Instagram, Facebook y WhatsApp con ManyChat y LLMs vía API de Groq (Llama 3.3), con historial de conversación y prompts personalizados.</p>
-    </div>
-  </section>
-
-</main>
-<aside>
-
-  <section>
-    <h2>Habilidades</h2>
-    <div class="skill"><b>Lenguajes</b><span>Python, TypeScript, JavaScript, PHP, SQL, HTML/CSS</span></div>
-    <div class="skill"><b>Frontend</b><span>React, Next.js, Tailwind CSS, Vite</span></div>
-    <div class="skill"><b>Datos y backend</b><span>Supabase (PostgreSQL, Auth, Realtime), MySQL, Firebase, Access, Excel/VBA</span></div>
-    <div class="skill"><b>Cloud y DevOps</b><span>Vercel, Docker, Git/GitHub, fundamentos de AWS</span></div>
-    <div class="skill"><b>Automatización e IA</b><span>APIs de LLMs, ManyChat, webhooks, PowerShell</span></div>
-    <div class="skill"><b>Broadcast</b><span>Squid/CGX, OBS, CasparCG, Premiere, After Effects</span></div>
-  </section>
-
-  <section>
-    <h2>Formación</h2>
-    <div class="skill edu"><b>Tecnicatura en Programación</b><span>Teclab · egreso dic. 2027</span></div>
-    <div class="skill edu"><b>Cloud Computing (AWS)</b><span>Materia con labs en AWS Academy</span></div>
-    <div class="skill edu"><b>Técnico en Informática</b><span>E.E.T. N°3 D. F. Sarmiento · 2011</span></div>
-  </section>
-
-  <section>
-    <h2>Idiomas</h2>
-    <div class="skill edu"><b>Español</b><span>Nativo</span></div>
-    <div class="skill edu"><b>Inglés</b><span>Básico técnico, en formación desde 2027</span></div>
-  </section>
-
-</aside>
 </div>
-</div>
+
 </body>
 </html>

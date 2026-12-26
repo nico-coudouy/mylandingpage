@@ -11,15 +11,15 @@ type Video = {
   role: { es: string; en: string };
 };
 
-const FULL_COURSE = { es: 'Cámara y edición del curso completo', en: 'Camera and editing of the full course' };
-const CLIP = { es: 'Cámara y edición', en: 'Camera and editing' };
+const FULL_COURSE = { es: 'Dirección, cámara y edición del curso completo', en: 'Directing, camera and editing of the full course' };
+const CLIP = { es: 'Dirección, cámara y edición', en: 'Directing, camera and editing' };
 
 /** Client videos, best first: the first one fills the big program window. */
 export const VIDEOS: Video[] = [
   {
     id: 'g85r3OG2FLw', title: 'Bordado en pedrería', client: 'Valito González', year: 2022,
     kind: { es: 'Promo de curso', en: 'Course promo' },
-    role: { es: 'Dirección, cámara y edición del curso completo', en: 'Directing, camera and editing of the full course' },
+    role: FULL_COURSE,
   },
   { id: 'KGPVACqKMdw', title: 'Clasificación y lavado de la madera', client: 'Mercado Rawson', year: 2021, kind: { es: 'Promo de curso', en: 'Course promo' }, role: FULL_COURSE },
   { id: 'Ue9IX4QmoHo', title: 'Clasificación y lavado de la madera', client: 'Mercado Rawson', year: 2022, kind: { es: 'Presentación de curso', en: 'Course introduction' }, role: FULL_COURSE },
